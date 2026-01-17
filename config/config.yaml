@@ -1,0 +1,25 @@
+model:
+  spacy_model: "en_core_web_sm"
+  transformer_model: "facebook/bart-large-mnli"
+  device: "auto"
+  batch_size: 16
+  max_length: 512
+  confidence_threshold: 0.5
+
+data:
+  training_samples: 1000
+  test_samples: 200
+  validation_split: 0.2
+  data_dir: "data"
+  output_dir: "outputs"
+
+ui:
+  port: 8501
+  host: "localhost"
+  debug: false
+  theme: "light"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: null
